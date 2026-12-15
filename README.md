@@ -28,3 +28,7 @@ Get the Windows 10/11 (`.exe`) installer from the [**Releases**](../../releases)
 1. **Load media:** Go to **Media Library → Choose folder** to add your presentations, videos, and images.
 2. **Go live:** Add files to a playlist, select your projector in the **Output** card, and click **Go Live**.
 3. **Connect wireless:** Open **Wireless → Guest Speaker → Start wireless server** (or **Admin Remote**) and share the local link/QR code and pairing code.
+
+## Version/Update
+v1.0.2 - ShowFlow v1.0.2:
+ - Record Timings. Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
