@@ -33,3 +33,4 @@ Get the Windows 10/11 (`.exe`) installer from the [**Releases**](../../releases)
 v1.0.2 - ShowFlow v1.0.2:
 - [New] - Record Timings. Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
 - [Removed] - Windows Hotspot buttons. Windows can't start a hotspot without a network connection to share, so the Start and Stop buttons failed at venues with no internet. The Wireless page now has a Network setup note: connect the laptop and the phone to the same network using a phone hotspot, a local Wi-Fi router, or a pocket WiFi. No internet is needed.
+- [Improved] - Phone connection. If the laptop has more than one network, ShowFlow now asks which one the phone is on instead of guessing, so the QR code always points to the right address. A short hint under the QR also reminds you to turn off mobile data if the page doesn't load.
