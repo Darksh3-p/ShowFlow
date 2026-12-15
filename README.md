@@ -31,4 +31,4 @@ Get the Windows 10/11 (`.exe`) installer from the [**Releases**](../../releases)
 
 ## Version/Update
 v1.0.2 - ShowFlow v1.0.2:
- - Record Timings. Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
+ - Added Record Timings | Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
