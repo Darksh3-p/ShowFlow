@@ -27,9 +27,9 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 
 ## Quick start
 
-1. **$\color{#1fae80}{\textsf{Load media:}}$** Go to **Media Library → Choose folder** to add your presentations, videos, and images.
-2. **$\color{#1fae80}{\textsf{Go live:}}$** Add files to a playlist, select your projector in the **Output** card, and click **Go Live**.
-3. **$\color{#1fae80}{\textsf{Connect wireless:}}$** Open **Wireless → Guest Speaker → Start wireless server** (or **Admin Remote**) and share the local link/QR code and pairing code.
+1. **$\color{#1FD2FF}{\textsf{Load media:}}$** Go to **Media Library → Choose folder** to add your presentations, videos, and images.
+2. **$\color{#1FD2FF}{\textsf{Go live:}}$** Add files to a playlist, select your projector in the **Output** card, and click **Go Live**.
+3. **$\color{#1FD2FF}{\textsf{Connect wireless:}}$** Open **Wireless → Guest Speaker → Start wireless server** (or **Admin Remote**) and share the local link/QR code and pairing code.
 
 ## Version/Update
 
