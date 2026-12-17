@@ -34,7 +34,7 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 ## Version/Update
 
 <details open>
-<summary><b>ShowFlow v1.0.3</b> ($\color{#FFBC1F}{\textsf{latest}}$)</summary>
+<summary><b>ShowFlow v1.0.3</b> ($\color{#18DF85}{\textsf{latest}}$)</summary>
 
 <br>
 
