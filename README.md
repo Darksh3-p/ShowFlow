@@ -1,3 +1,5 @@
+<img src="ShowFlow.png" alt="ShowFlow" width="500">
+
 # ShowFlow
 
 ![Platforms](https://img.shields.io/badge/platform-Windows-informational)
