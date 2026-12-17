@@ -1,4 +1,4 @@
-<img src="ShowFlow.png" alt="ShowFlow" width="500">
+<img src="ShowFlow.png" alt="ShowFlow" width="200">
 
 # ShowFlow
 
