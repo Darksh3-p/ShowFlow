@@ -34,7 +34,7 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 ## Version/Update
 
 <details open>
-<summary><b>ShowFlow v1.0.3</b> ($\color{#DF1872}{\textsf{latest}}$)</summary>
+<summary><b>ShowFlow v1.0.3</b> ($\color{#FFBC1F}{\textsf{latest}}$)</summary>
 
 <br>
 
@@ -48,7 +48,7 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 
 <br>
 
-- $\color{#1fae80}{\textsf{[New]}}$ - Record Timings. Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
+- $\color{#FFBC1F}{\textsf{[New]}}$ - Record Timings. Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
 - $\color{#f94254}{\textsf{[Removed]}}$ - Windows Hotspot buttons. Windows can't start a hotspot without a network connection to share, so the Start and Stop buttons failed at venues with no internet. The Wireless page now has a Network setup note: connect the laptop and the phone to the same network using a phone hotspot, a local Wi-Fi router, or a pocket WiFi. No internet is needed.
 - $\color{#3782fd}{\textsf{[Improved]}}$ - Phone connection. If the laptop has more than one network, ShowFlow now asks which one the phone is on instead of guessing, so the QR code always points to the right address. A short hint under the QR also reminds you to turn off mobile data if the page doesn't load.
 
@@ -56,7 +56,7 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 
 ## Project status
 
-ShowFlow is an **$\color{#fb923c}{\textsf{early release}}$**. The code has been reviewed and unit-tested in parts, but has had limited testing on real projectors and with decks authored in Microsoft PowerPoint. Please test before relying on it at an important event, and [open an issue](../../issues/new/choose) for anything that goes wrong.
+ShowFlow is an **$\color{#FFBC1F}{\textsf{early release}}$**. The code has been reviewed and unit-tested in parts, but has had limited testing on real projectors and with decks authored in Microsoft PowerPoint. Please test before relying on it at an important event, and [open an issue](../../issues/new/choose) for anything that goes wrong.
 
 ## Security
 
