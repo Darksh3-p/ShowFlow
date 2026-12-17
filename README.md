@@ -6,6 +6,12 @@
 
 **Run an event's slides, videos, and images on a projector from one simple control screen—with wireless guest speaker and phone control. No PowerPoint needed, and nothing for speakers to install.**
 
+## Download
+
+Get the Windows 10/11 (`.exe`) installer from the [**Releases**](../../releases) page.
+
+**Note:** The installer is not code-signed, so Windows SmartScreen may appear. Click **More info → Run anyway** to install.
+
 Built for churches, weddings, school programs, and conferences: anywhere one operator runs the screen, including on standard or older laptops without lag.
 
 ## Why ShowFlow?
@@ -18,12 +24,6 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 - **Built-in event audio:** Play background music (MP3, WAV, M4A, OGG, FLAC) that automatically lowers during videos, trigger sound effects (with favorites and overlap mode), and switch audio/Bluetooth outputs easily.
 - **Distraction-free live mode:** Automatically silences Windows notifications and pop-ups while ShowFlow is open, restoring your settings on exit.
 - **100% local and offline:** Runs completely on your PC and local Wi-Fi—no accounts or cloud required.
-
-## Download
-
-Get the Windows 10/11 (`.exe`) installer from the [**Releases**](../../releases) page.
-
-**Note:** The installer is not code-signed, so Windows SmartScreen may appear. Click **More info → Run anyway** to install.
 
 ## Quick start
 
