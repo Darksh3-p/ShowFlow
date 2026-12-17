@@ -23,7 +23,7 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 - **$\color{#FFBC1F}{\textsf{Smart projector output:}}$** Send output to a second display with live preview, idle/black screens, a persistent background program deck, and operator tools (laser, pen, highlighter, zoom, spotlight).
 - **$\color{#FFBC1F}{\textsf{Built-in event audio:}}$** Play background music (MP3, WAV, M4A, OGG, FLAC) that automatically lowers during videos, trigger sound effects (with favorites and overlap mode), and switch audio/Bluetooth outputs easily.
 - **$\color{#FFBC1F}{\textsf{Distraction-free live mode:}}$** Automatically silences Windows notifications and pop-ups while ShowFlow is open, restoring your settings on exit.
-- **$\color{#FFBC1F}{\textsf{100\% local and offline:}}$** Runs completely on your PC and local Wi-Fi—no accounts or cloud required.
+- **$\color{#FFBC1F}{\textsf{100% local and offline:}}$** Runs completely on your PC and local Wi-Fi—no accounts or cloud required.
 
 ## Quick start
 
