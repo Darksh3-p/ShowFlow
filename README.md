@@ -8,7 +8,7 @@
 
 ## Download
 
-Get the ShowFlow Latest Windows 10/11 installer here [v1.0.3](https://github.com/Darksh3-p/ShowFlow/releases/download/v1.0.3/ShowFlow_1.0.3_x64-setup.exe).
+Get the ShowFlow Latest Windows 10/11 installer [here](https://github.com/Darksh3-p/ShowFlow/releases/download/v1.0.3/ShowFlow_1.0.3_x64-setup.exe).
 
 **$\color{#fb923c}{\textsf{Note:}}$** The installer is not code-signed, so Windows SmartScreen may appear. Click **More info → Run anyway** to install.
 
