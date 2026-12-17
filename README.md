@@ -4,7 +4,7 @@
 
 ![Platforms](https://img.shields.io/badge/platform-Windows-7450fc?labelColor=141746)
 
-**$\color{#7450fc}{\textsf{Run an event's slides, videos, and images on a projector from one simple control screen—with wireless guest speaker and phone control. No PowerPoint needed, and nothing for speakers to install.}}$**
+**$\color{#18DF85}{\textsf{Run an event's slides, videos, and images on a projector from one simple control screen—with wireless guest speaker and phone control. No PowerPoint needed, and nothing for speakers to install.}}$**
 
 ## Download
 
