@@ -16,14 +16,14 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 
 ## Why ShowFlow?
 
-- **$\color{#7450fc}{\textsf{Ultra-lightweight:}}$** A less than 5 MB installer that uses only 100-200 MB of RAM, running smoothly on older 4 GB laptops.
-- **$\color{#7450fc}{\textsf{No PowerPoint needed:}}$** Opens `.pptx` and `.ppsx` files natively—complete with animations, automatic morph transitions, and live text editing.
-- **$\color{#7450fc}{\textsf{Wireless guest speaker portal:}}$** Speakers open the link in their laptop's browser (or scan the QR code with a phone), enter a pairing code, upload their slides, and control Next/Previous with notes, laser, pen, and highlighter tools. You can take control back at any time.
-- **$\color{#7450fc}{\textsf{Phone admin remote:}}$** Scan a separate QR code on your phone to control playback, playlists, volume, and media folder search remotely.
-- **$\color{#7450fc}{\textsf{Smart projector output:}}$** Send output to a second display with live preview, idle/black screens, a persistent background program deck, and operator tools (laser, pen, highlighter, zoom, spotlight).
-- **$\color{#7450fc}{\textsf{Built-in event audio:}}$** Play background music (MP3, WAV, M4A, OGG, FLAC) that automatically lowers during videos, trigger sound effects (with favorites and overlap mode), and switch audio/Bluetooth outputs easily.
-- **$\color{#7450fc}{\textsf{Distraction-free live mode:}}$** Automatically silences Windows notifications and pop-ups while ShowFlow is open, restoring your settings on exit.
-- **$\color{#7450fc}{\textsf{100\% local and offline:}}$** Runs completely on your PC and local Wi-Fi—no accounts or cloud required.
+- **$\color{#FFBC1F}{\textsf{Ultra-lightweight:}}$** A less than 5 MB installer that uses only 100-200 MB of RAM, running smoothly on older 4 GB laptops.
+- **$\color{#FFBC1F}{\textsf{No PowerPoint needed:}}$** Opens `.pptx` and `.ppsx` files natively—complete with animations, automatic morph transitions, and live text editing.
+- **$\color{#FFBC1F}{\textsf{Wireless guest speaker portal:}}$** Speakers open the link in their laptop's browser (or scan the QR code with a phone), enter a pairing code, upload their slides, and control Next/Previous with notes, laser, pen, and highlighter tools. You can take control back at any time.
+- **$\color{#FFBC1F}{\textsf{Phone admin remote:}}$** Scan a separate QR code on your phone to control playback, playlists, volume, and media folder search remotely.
+- **$\color{#FFBC1F}{\textsf{Smart projector output:}}$** Send output to a second display with live preview, idle/black screens, a persistent background program deck, and operator tools (laser, pen, highlighter, zoom, spotlight).
+- **$\color{#FFBC1F}{\textsf{Built-in event audio:}}$** Play background music (MP3, WAV, M4A, OGG, FLAC) that automatically lowers during videos, trigger sound effects (with favorites and overlap mode), and switch audio/Bluetooth outputs easily.
+- **$\color{#FFBC1F}{\textsf{Distraction-free live mode:}}$** Automatically silences Windows notifications and pop-ups while ShowFlow is open, restoring your settings on exit.
+- **$\color{#FFBC1F}{\textsf{100\% local and offline:}}$** Runs completely on your PC and local Wi-Fi—no accounts or cloud required.
 
 ## Quick start
 
