@@ -30,6 +30,10 @@ Get the Windows 10/11 (`.exe`) installer from the [**Releases**](../../releases)
 3. **Connect wireless:** Open **Wireless → Guest Speaker → Start wireless server** (or **Admin Remote**) and share the local link/QR code and pairing code.
 
 ## Version/Update
+v1.0.3 - ShowFlow v1.0.3:
+- [New] - Sound Effects on the Admin Remote. A new Effects tab lets you play your sound effects from your phone, with categories, favorites, search, volume, and Stop all. The sounds play on the laptop, where you still choose the effects folder.
+- [Improved] - Background music controls. They now have their own "Background music" label under Sound and more on the Admin Remote, so they're easy to tell apart from the main volume.
+
 v1.0.2 - ShowFlow v1.0.2:
 - [New] - Record Timings. Play a presentation live and ShowFlow remembers how long each slide stayed on screen. Save the timings into the file, and it moves to the next slide by itself from then on.
 - [Removed] - Windows Hotspot buttons. Windows can't start a hotspot without a network connection to share, so the Start and Stop buttons failed at venues with no internet. The Wireless page now has a Network setup note: connect the laptop and the phone to the same network using a phone hotspot, a local Wi-Fi router, or a pocket WiFi. No internet is needed.
