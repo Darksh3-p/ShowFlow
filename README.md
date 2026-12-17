@@ -38,8 +38,8 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 
 <br>
 
-- $\color{#1fae80}{\textsf{[New]}}$ - Sound Effects on the Admin Remote. A new Effects tab lets you play your sound effects from your phone, with categories, favorites, search, volume, and Stop all. The sounds play on the laptop, where you still choose the effects folder.
-- $\color{#3782fd}{\textsf{[Improved]}}$ - Background music controls. They now have their own "Background music" label under Sound and more on the Admin Remote, so they're easy to tell apart from the main volume.
+- $\color{#D2FF1F}{\textsf{[New]}}$ - Sound Effects on the Admin Remote. A new Effects tab lets you play your sound effects from your phone, with categories, favorites, search, volume, and Stop all. The sounds play on the laptop, where you still choose the effects folder.
+- $\color{#FF4C1F}{\textsf{[Improved]}}$ - Background music controls. They now have their own "Background music" label under Sound and more on the Admin Remote, so they're easy to tell apart from the main volume.
 
 </details>
 
