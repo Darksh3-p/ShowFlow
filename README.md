@@ -8,7 +8,7 @@
 
 ## Download
 
-Get the ShowFlow v1.0.3 Windows 10/11 (`.exe`) installer from the [![Releases](https://img.shields.io/badge/Download-Releases-7450fc?labelColor=141746)](../../releases) page.
+Get the ShowFlow v1.0.3 Windows 10/11 (`.exe`) installer from the [$\color{#7450fc}{\textbf{\textsf{Releases}}}$](../../releas/v1.0.3) page.
 
 **$\color{#fb923c}{\textsf{Note:}}$** The installer is not code-signed, so Windows SmartScreen may appear. Click **More info → Run anyway** to install.
 
