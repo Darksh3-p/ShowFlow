@@ -34,7 +34,16 @@ Built for churches, weddings, school programs, and conferences: anywhere one ope
 ## Version/Update
 
 <details open>
-<summary><b>ShowFlow v1.0.3</b> ($\color{#18DF85}{\textsf{latest}}$)</summary>
+<summary><b>ShowFlow v1.0.4</b> ($\color{#18DF85}{\textsf{latest}}$)</summary>
+
+<br>
+
+- $\color{#FFBC1F}{\textsf{[New]}}$ - Lightweight interface for old laptops. A new "Lightweight interface" switch in Settings > Playback changes ShowFlow to a flat, light look with no blur, glow or animations, so it runs smoother on older or slower laptops. It applies at once, and your choice is remembered. The standard look stays the default.
+
+</details>
+
+<details>
+<summary><b>ShowFlow v1.0.3</b></summary>
 
 <br>
 
