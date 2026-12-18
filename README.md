@@ -12,10 +12,9 @@ Get the ShowFlow Latest Windows 10/11 installer [HERE](https://github.com/Darksh
 
 **$\color{#1FD2FF}{\textsf{NOTE:}}$** The installer is not code-signed, so Windows SmartScreen may appear. Click **More info → Run anyway** to install.
 
-Built for churches, weddings, school programs, and conferences: anywhere one operator runs the screen, including on standard or older laptops without lag.
-
 ## Why ShowFlow?
 
+Built for churches, weddings, school programs, and conferences: anywhere one operator runs the screen, including on standard or older laptops without lag.
 - **$\color{#FFBC1F}{\textsf{Ultra-lightweight:}}$** A less than 5 MB installer that uses only 100-200 MB of RAM, running smoothly on older 4 GB laptops.
 - **$\color{#FFBC1F}{\textsf{No PowerPoint needed:}}$** Opens `.pptx` and `.ppsx` files natively—complete with animations, automatic morph transitions, and live text editing.
 - **$\color{#FFBC1F}{\textsf{Wireless guest speaker portal:}}$** Speakers open the link in their laptop's browser (or scan the QR code with a phone), enter a pairing code, upload their slides, and control Next/Previous with notes, laser, pen, and highlighter tools. You can take control back at any time.
